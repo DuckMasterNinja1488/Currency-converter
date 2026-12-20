@@ -15,7 +15,7 @@ pip install -r requirements.txt
 ```
 API_KEY=21ecde8b8de54395928e7e4299dd7e27f9e78
 ```
-Получить токен API_KEY можно на сайте <a href="[https://calendarific.com/api-documentation](https://www.exchangerate-api.com/)">Exchange Rate API</a>
+Получить токен API_KEY можно на сайте [Exchange Rate API](https://www.exchangerate-api.com/)
 ## Как Запустить проекта
 
 сначала, надо скачать проект и открыть его напимер в PyCharm. Выберите скачанный проект и становите все нужные зависимости. После, зайдите в командную строку, после этого пропишите ```
